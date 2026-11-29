@@ -40,7 +40,7 @@ public:
 
         for(int k = i; k <= j; k++){
             int cut = cuts[j+1] - cuts[i-1];
-            cut += miniCost(i, k-1, cuts) + miniCost(k+1, j, cuts);
+            cut += miniCost(i, k-1, cuts) + miniCost(k+1, j, cuts);//Once a cut is made then it isnt possible to make the cut at same position
             mini = min(mini, cut);
         }
 
